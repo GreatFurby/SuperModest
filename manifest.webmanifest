@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "Super Modest Hyper Tunnel Run",
+  "short_name": "Super Modest",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#100822",
+  "background_color": "#100822",
+  "icons": [
+    {
+      "src": "./modest-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./modest-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
